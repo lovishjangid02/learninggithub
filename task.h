@@ -6,8 +6,9 @@
 #include <vector>
 using namespace std;
 
-struct Task {
-    int id;
+struct Task
+{
+    int n;
     string title;
     bool completed;
 };
